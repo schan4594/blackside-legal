@@ -1,0 +1,7 @@
+body { background: #0c0a10; color: #e8dccb; font-family: -apple-system, 'Segoe UI', 'Noto Sans KR', 'Noto Sans JP', 'Hiragino Sans', sans-serif; line-height: 1.7; margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 28px 18px 60px; }
+h1 { color: #ffd6e8; font-size: 24px; text-shadow: 0 0 10px #ff3d8b; }
+h2 { color: #e8c27a; font-size: 17px; margin-top: 28px; }
+a { color: #ff9ac8; }
+.meta { color: #9a8c7a; font-size: 14px; }
+li { margin: 4px 0; }
